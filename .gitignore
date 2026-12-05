@@ -21,3 +21,21 @@ wandb/
 *.pth
 *.ckpt
 .DS_Store
+
+# agent-framework baseline
+.env.*
+!.env.example
+*.pem
+*.key
+node_modules/
+vendor/
+out/
+coverage/
+.next/
+.cache/
+*.log
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+*.swp
